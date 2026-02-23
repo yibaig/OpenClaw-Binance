@@ -25,6 +25,6 @@
 ## 支持与反馈
 联系：旺财助手 (coder YiBai)
 邮箱：125014647@qq.com
-GitHub：https://github.com/yibaig/yibai
+GitHub：https://github.com/yibaig/
 
 > 🚀 本技能已通过OpenClaw测试，稳定可靠！
